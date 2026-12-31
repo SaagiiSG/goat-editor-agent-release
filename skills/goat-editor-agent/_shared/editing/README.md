@@ -29,7 +29,7 @@ Run: `python3 motion-graphic-libraries/run.py <proj> <stage...>` (stages and `sp
 
 Bundled in `motion-graphic-libraries/assets/`:
 
-- **Inter** (3 woff2 files): SIL Open Font License 1.1. Free to use and ship, including commercially; may not be sold on its own.
+- **Inter** (3 woff2 files): SIL Open Font License 1.1. Free to use and ship, including commercially; may not be sold on its own. The licence text ships next to them in `fonts/OFL.txt`.
 - **gsap.min.js** (GSAP 3.14.2): the header in the file (left untouched) says "Copyright 2025, GreenSock. All rights reserved.
   Subject to the terms at https://gsap.com/standard-license". Read on gsap.com on 28 Dec 2026: the standard license (effective
   30 Apr 2025, last modified 30 May 2025, copyright Webflow) covers commercial use at no charge. It has no clause about end users
@@ -42,6 +42,6 @@ Downloaded on the buyer's machine:
 - **hyperframes** (npm, pinned 0.7.109 by stage 00): Apache-2.0 (its `package.json`). Downloaded by `npm`, not redistributed here.
 - **Google Fonts**: each family is under the SIL OFL or Apache 2.0, free for commercial use; fetched from fonts.googleapis.com on demand.
 - **Whisper model** (large-v3 via faster-whisper, from Hugging Face): MIT (OpenAI Whisper weights). The optional Mongolian model
-  `bayartsogt/whisper-large-v2-mn-13` is a community fine-tune; check its model card before shipping it.
+  `bayartsogt/whisper-large-v2-mn-13` is a community fine-tune under Apache-2.0 (its Hugging Face model card, read 30 Dec 2026).
 - **Emoji images**: `emoji-datasource-google` (jsDelivr): the package is MIT, the artwork is Google Noto Emoji (Apache 2.0).
   The earlier engine fetched Apple's artwork, which is not licensed for redistribution; that was swapped out.
