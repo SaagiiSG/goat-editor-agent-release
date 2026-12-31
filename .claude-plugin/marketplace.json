@@ -1,0 +1,16 @@
+{
+  "name": "goat-editor-agent",
+  "owner": {
+    "name": "GOAT Academy"
+  },
+  "metadata": {
+    "description": "GOAT editor agent: reel ideas from top videos in a niche, then your clip edited in a reference's style."
+  },
+  "plugins": [
+    {
+      "name": "goat-editor-agent",
+      "source": "./",
+      "description": "Gives a business owner reel ideas taken from the best-performing videos in their niche, then edits their own clip in the style of the reference they pick."
+    }
+  ]
+}

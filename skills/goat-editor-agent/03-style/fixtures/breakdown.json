@@ -1,0 +1,470 @@
+{
+ "schema": "rea_video.breakdown.v1",
+ "source": {
+  "duration": 14.533,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920
+ },
+ "shots": [
+  {
+   "id": "shot_001",
+   "index": 1,
+   "start": 0,
+   "end": 3.1,
+   "duration": 3.1,
+   "verdict": "code / template render"
+  },
+  {
+   "id": "shot_002",
+   "index": 2,
+   "start": 3.1,
+   "end": 4.3,
+   "duration": 1.2,
+   "verdict": "live action + code / editor overlays (subtitles, text labels, title); brings in real material (live footage (own footage or a film / drama clip, confirm by looking))"
+  },
+  {
+   "id": "shot_003",
+   "index": 3,
+   "start": 4.3,
+   "end": 5.433,
+   "duration": 1.133,
+   "verdict": "live action + code / editor overlays (text labels, title); brings in real material (live footage)"
+  },
+  {
+   "id": "shot_004",
+   "index": 4,
+   "start": 5.433,
+   "end": 5.6,
+   "duration": 0.167,
+   "verdict": "live action + code / editor overlays (subtitles, title); brings in real material (live footage (own footage or a film / drama clip, confirm by looking))"
+  },
+  {
+   "id": "shot_005",
+   "index": 5,
+   "start": 5.6,
+   "end": 6.2,
+   "duration": 0.6,
+   "verdict": "AI-generated video + code / editor overlays (subtitles, text labels, title)"
+  },
+  {
+   "id": "shot_006",
+   "index": 6,
+   "start": 6.2,
+   "end": 6.567,
+   "duration": 0.367,
+   "verdict": "live action + code / editor overlays (subtitles, title); brings in real material (live footage (own footage or a film / drama clip, confirm by looking))"
+  },
+  {
+   "id": "shot_007",
+   "index": 7,
+   "start": 6.567,
+   "end": 8.367,
+   "duration": 1.8,
+   "verdict": "live action + code / editor overlays (subtitles, text labels, title); brings in real material (live footage (own footage or a film / drama clip, confirm by looking))"
+  },
+  {
+   "id": "shot_008",
+   "index": 8,
+   "start": 8.367,
+   "end": 8.7,
+   "duration": 0.333,
+   "verdict": "AI-generated video + code / editor overlays (subtitles, text labels, title)"
+  },
+  {
+   "id": "shot_009",
+   "index": 9,
+   "start": 8.7,
+   "end": 9.5,
+   "duration": 0.8,
+   "verdict": "live action + code / editor overlays (subtitles, text labels, title); brings in real material (live footage (own footage or a film / drama clip, confirm by looking))"
+  },
+  {
+   "id": "shot_010",
+   "index": 10,
+   "start": 9.5,
+   "end": 9.9,
+   "duration": 0.4,
+   "verdict": "AI-generated video + code / editor overlays (subtitles, title, static graphics)"
+  },
+  {
+   "id": "shot_011",
+   "index": 11,
+   "start": 9.9,
+   "end": 10.267,
+   "duration": 0.367,
+   "verdict": "live action + code / editor overlays (subtitles, text labels, title, static graphics); brings in real material (live footage (own footage or a film / drama clip, confirm by looking))"
+  },
+  {
+   "id": "shot_012",
+   "index": 12,
+   "start": 10.267,
+   "end": 10.533,
+   "duration": 0.267,
+   "verdict": "AI-generated video + code / editor overlays (subtitles, text labels, title, static graphics)"
+  },
+  {
+   "id": "shot_013",
+   "index": 13,
+   "start": 10.533,
+   "end": 10.9,
+   "duration": 0.367,
+   "verdict": "live action + code / editor overlays (subtitles, text labels, title, static graphics); brings in real material (live footage (own footage or a film / drama clip, confirm by looking))"
+  },
+  {
+   "id": "shot_014",
+   "index": 14,
+   "start": 10.9,
+   "end": 11.333,
+   "duration": 0.433,
+   "verdict": "live action + code / editor overlays (subtitles, text labels, title); brings in real material (live footage (own footage or a film / drama clip, confirm by looking))"
+  },
+  {
+   "id": "shot_015",
+   "index": 15,
+   "start": 11.333,
+   "end": 14.533,
+   "duration": 3.2,
+   "verdict": "code / template render"
+  }
+ ],
+ "packaging": {
+  "counts": {
+   "text": {
+    "label": 9,
+    "subtitle": 2,
+    "counter": 3,
+    "huazi": 2
+   },
+   "stickers": 0
+  },
+  "text_cues": [
+   {
+    "t0": 3,
+    "t1": 5.5,
+    "text": "word",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut"
+    },
+    "style": {
+     "fill_name": "white",
+     "highlight_name": "grey"
+    }
+   },
+   {
+    "t0": 3,
+    "t1": 5.5,
+    "text": "@creator",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut"
+    },
+    "style": {
+     "fill_name": "grey"
+    }
+   },
+   {
+    "t0": 3,
+    "t1": 5.5,
+    "text": "@creator",
+    "kind": "subtitle",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut"
+    },
+    "style": {
+     "fill_name": "white"
+    }
+   },
+   {
+    "t0": 3,
+    "t1": 4.1,
+    "text": "word",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut"
+    },
+    "style": {
+     "fill_name": "white",
+     "highlight_name": "black"
+    }
+   },
+   {
+    "t0": 3,
+    "t1": 5.1,
+    "text": "word",
+    "kind": "counter",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut"
+    },
+    "style": {
+     "fill_name": "black",
+     "box": true,
+     "box_name": "yellow"
+    }
+   },
+   {
+    "t0": 4,
+    "t1": 4.1,
+    "text": "word",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut"
+    },
+    "style": {
+     "fill_name": "yellow",
+     "highlight_name": "black"
+    }
+   },
+   {
+    "t0": 5.5,
+    "t1": 11.4,
+    "text": "@creator",
+    "kind": "subtitle",
+    "band": "top",
+    "style": {
+     "fill_name": "white"
+    }
+   },
+   {
+    "t0": 5.5,
+    "t1": 8.2,
+    "text": "word",
+    "kind": "label",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "cut"
+    },
+    "style": {
+     "fill_name": "white"
+    }
+   },
+   {
+    "t0": 5.5,
+    "t1": 8.2,
+    "text": "@creator",
+    "kind": "label",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "cut"
+    },
+    "style": {
+     "fill_name": "white"
+    }
+   },
+   {
+    "t0": 5.9,
+    "t1": 6.3,
+    "text": "word",
+    "kind": "counter",
+    "band": "middle",
+    "anim_in": {
+     "kind": "slide"
+    },
+    "style": {
+     "fill_name": "black",
+     "box": true,
+     "box_name": "yellow"
+    }
+   },
+   {
+    "t0": 6.5,
+    "t1": 9.1,
+    "text": "word",
+    "kind": "label",
+    "band": "middle",
+    "style": {
+     "fill_name": "white"
+    }
+   },
+   {
+    "t0": 8.5,
+    "t1": 11.4,
+    "text": "word",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade"
+    },
+    "style": {
+     "fill_name": "white"
+    }
+   },
+   {
+    "t0": 8.4,
+    "t1": 11.4,
+    "text": "@creator",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut"
+    },
+    "style": {
+     "fill_name": "white"
+    }
+   },
+   {
+    "t0": 7.5,
+    "t1": 14.6,
+    "text": "word",
+    "kind": "counter",
+    "band": "middle",
+    "style": {
+     "fill_name": "yellow"
+    }
+   },
+   {
+    "t0": 11.4,
+    "t1": 14.6,
+    "text": "word",
+    "kind": "huazi",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut"
+    },
+    "style": {
+     "fill_name": "black",
+     "box": true,
+     "box_name": "yellow"
+    }
+   },
+   {
+    "t0": 11.4,
+    "t1": 14.6,
+    "text": "word",
+    "kind": "huazi",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut"
+    },
+    "style": {
+     "fill_name": "black",
+     "box": true,
+     "box_name": "yellow"
+    }
+   }
+  ]
+ },
+ "audio": {
+  "voice": {
+   "present": true,
+   "ratio": 0.341,
+   "segments": [
+    [
+     3,
+     4
+    ],
+    [
+     5.5,
+     7
+    ],
+    [
+     8.5,
+     10
+    ],
+    [
+     12,
+     13
+    ]
+   ]
+  },
+  "music": {
+   "present": false,
+   "ratio": 0
+  },
+  "sfx": {
+   "events": [
+    {
+     "t": 0.662,
+     "type": "whoosh",
+     "confidence": "low",
+     "strength": 4.2
+    },
+    {
+     "t": 1.242,
+     "type": "ding",
+     "confidence": "low",
+     "strength": 5.4
+    },
+    {
+     "t": 1.405,
+     "type": "whoosh",
+     "confidence": "low",
+     "strength": 6
+    },
+    {
+     "t": 1.521,
+     "type": "ding",
+     "confidence": "low",
+     "strength": 4.8
+    },
+    {
+     "t": 1.846,
+     "type": "typing",
+     "confidence": "low",
+     "strength": 7.9
+    },
+    {
+     "t": 1.95,
+     "type": "ding",
+     "confidence": "low",
+     "strength": 9.9
+    },
+    {
+     "t": 3.994,
+     "type": "whoosh",
+     "confidence": "low",
+     "strength": 3
+    },
+    {
+     "t": 4.156,
+     "type": "whoosh",
+     "confidence": "low",
+     "strength": 4.4
+    },
+    {
+     "t": 10.112,
+     "type": "whoosh",
+     "confidence": "low",
+     "strength": 4.8
+    },
+    {
+     "t": 11.691,
+     "type": "ding",
+     "confidence": "low",
+     "strength": 5
+    },
+    {
+     "t": 13.015,
+     "type": "ding",
+     "confidence": "low",
+     "strength": 3.1
+    },
+    {
+     "t": 13.166,
+     "type": "ding",
+     "confidence": "low",
+     "strength": 5.8
+    },
+    {
+     "t": 13.375,
+     "type": "whoosh",
+     "confidence": "low",
+     "strength": 6.3
+    }
+   ]
+  }
+ },
+ "aspects": {
+  "editing": {
+   "cuts_per_min": 57.8,
+   "avg_shot_s": 0.97
+  }
+ }
+}

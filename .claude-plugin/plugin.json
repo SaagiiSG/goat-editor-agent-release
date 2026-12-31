@@ -1,0 +1,17 @@
+{
+  "name": "goat-editor-agent",
+  "version": "0.1.0",
+  "description": "Gives a business owner reel ideas taken from the best-performing videos in their niche, then edits their own clip in the style of the reference they pick.",
+  "author": {
+    "name": "GOAT Academy"
+  },
+  "keywords": [
+    "video",
+    "editing",
+    "reels",
+    "tiktok",
+    "shorts",
+    "ideas",
+    "ffmpeg"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+ "caption": {
+  "font": "Inter",
+  "weight": 700,
+  "size_px": 54,
+  "fill": "#FFFFFF",
+  "highlight": null,
+  "stroke": null,
+  "shadow": "0 0 20px rgba(0,0,0,.65),0 0 20px rgba(0,0,0,.65),0 0 20px rgba(0,0,0,.65)",
+  "box": false,
+  "box_color": "rgba(0,0,0,.72)",
+  "y": null
+ },
+ "title": {
+  "font": "Inter",
+  "weight": 800,
+  "size_px": 140,
+  "fill": "#FFFFFF",
+  "box": false,
+  "box_color": "rgba(0,0,0,.72)"
+ },
+ "accent": "#FFFFFF",
+ "bands": {
+  "top": 420,
+  "middle": 760,
+  "bottom": 1150
+ },
+ "captions": {
+  "max_words": 4,
+  "max_chars": 22
+ }
+}

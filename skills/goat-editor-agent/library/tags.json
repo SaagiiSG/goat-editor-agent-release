@@ -1,0 +1,315 @@
+{
+  "niches": [
+    {
+      "id": "hair-barber",
+      "label": "Hair salon, barbershop (also multi-location)",
+      "group": "Beauty & personal services"
+    },
+    {
+      "id": "nails-lashes",
+      "label": "Nails, lashes, beauty services",
+      "group": "Beauty & personal services"
+    },
+    {
+      "id": "fitness-wellness",
+      "label": "Fitness and wellness coaches, gyms",
+      "group": "Beauty & personal services"
+    },
+    {
+      "id": "fashion",
+      "label": "Clothing, underwear, shoes",
+      "group": "Retail, shops & ecom"
+    },
+    {
+      "id": "skincare-cosmetics",
+      "label": "Skincare, cosmetics, beauty brands (incl. imports)",
+      "group": "Retail, shops & ecom"
+    },
+    {
+      "id": "home-goods",
+      "label": "Home goods, decor",
+      "group": "Retail, shops & ecom"
+    },
+    {
+      "id": "furniture",
+      "label": "Custom furniture",
+      "group": "Retail, shops & ecom"
+    },
+    {
+      "id": "auto-parts",
+      "label": "Auto parts, car services",
+      "group": "Retail, shops & ecom"
+    },
+    {
+      "id": "electronics",
+      "label": "Smart tech, electronics",
+      "group": "Retail, shops & ecom"
+    },
+    {
+      "id": "wholesale",
+      "label": "Wholesale and import",
+      "group": "Retail, shops & ecom"
+    },
+    {
+      "id": "restaurant-cafe",
+      "label": "Restaurant, cafe",
+      "group": "Hospitality & food"
+    },
+    {
+      "id": "hotel",
+      "label": "Hotel, guesthouse",
+      "group": "Hospitality & food"
+    },
+    {
+      "id": "real-estate",
+      "label": "Real estate agents",
+      "group": "Real estate, trades & local B2B"
+    },
+    {
+      "id": "construction",
+      "label": "Construction, building materials (e.g. concrete)",
+      "group": "Real estate, trades & local B2B"
+    },
+    {
+      "id": "printing-design",
+      "label": "Printing (e.g. UV DTF), signs, design",
+      "group": "Real estate, trades & local B2B"
+    },
+    {
+      "id": "travel",
+      "label": "Travel agency",
+      "group": "Real estate, trades & local B2B"
+    },
+    {
+      "id": "logistics",
+      "label": "Cargo, logistics",
+      "group": "Real estate, trades & local B2B"
+    },
+    {
+      "id": "agency-web",
+      "label": "Web and marketing agencies",
+      "group": "Real estate, trades & local B2B"
+    },
+    {
+      "id": "education-consulting",
+      "label": "College counsellor, tutoring, courses",
+      "group": "Education, creative & tech soloists"
+    },
+    {
+      "id": "psychology-coaching",
+      "label": "Psychologist, life or business coach",
+      "group": "Education, creative & tech soloists"
+    },
+    {
+      "id": "finance-trading",
+      "label": "Trader, finance educator",
+      "group": "Education, creative & tech soloists"
+    },
+    {
+      "id": "creative",
+      "label": "3D designer, director, video or content editor",
+      "group": "Education, creative & tech soloists"
+    },
+    {
+      "id": "ai-automation",
+      "label": "AI and automation builders (e.g. n8n)",
+      "group": "Education, creative & tech soloists"
+    }
+  ],
+  "formats": [
+    {
+      "id": "talking-head",
+      "label": "Talking head",
+      "what": "One person talking to the camera"
+    },
+    {
+      "id": "walk-and-talk",
+      "label": "Walk and talk",
+      "what": "Talking while walking, the place moving behind"
+    },
+    {
+      "id": "voiceover-broll",
+      "label": "Voiceover + clips",
+      "what": "A voice over cut clips, no face"
+    },
+    {
+      "id": "before-after",
+      "label": "Before / after",
+      "what": "The change shown side by side or as a reveal"
+    },
+    {
+      "id": "process",
+      "label": "Process",
+      "what": "The work start to finish, sped up"
+    },
+    {
+      "id": "tips-list",
+      "label": "Tips list",
+      "what": "\"3 ways to...\", numbered points"
+    },
+    {
+      "id": "myth-mistake",
+      "label": "Myth or mistake",
+      "what": "\"Stop doing X\", a wrong belief fixed"
+    },
+    {
+      "id": "product-showcase",
+      "label": "Product showcase",
+      "what": "The product up close, in use, unboxed"
+    },
+    {
+      "id": "testimonial",
+      "label": "Customer story",
+      "what": "A customer talking or reacting"
+    },
+    {
+      "id": "behind-scenes",
+      "label": "Behind the scenes",
+      "what": "A day at work, the team, the place"
+    },
+    {
+      "id": "pov-skit",
+      "label": "POV / skit",
+      "what": "A short scene acted out, often funny"
+    },
+    {
+      "id": "green-screen",
+      "label": "Green screen",
+      "what": "Talking in front of a screenshot, post or photo"
+    },
+    {
+      "id": "text-only",
+      "label": "Text on screen",
+      "what": "No voice: text over clips and music"
+    },
+    {
+      "id": "offer-reveal",
+      "label": "Offer or price reveal",
+      "what": "A deal, a price or a launch, shown fast"
+    },
+    {
+      "id": "reply-comment",
+      "label": "Reply to a comment",
+      "what": "A video answering a viewer's comment"
+    },
+    {
+      "id": "screen-explainer",
+      "label": "Screen or board explainer",
+      "what": "A screen recording or drawing board with a voice"
+    },
+    {
+      "id": "trend-sound",
+      "label": "Trend",
+      "what": "A trending sound or meme, made to fit the business"
+    },
+    {
+      "id": "other",
+      "label": "Other",
+      "what": "Fits nothing above; the tagger lists these"
+    }
+  ],
+  "styles": [
+    {
+      "id": "animated-captions",
+      "label": "Animated captions",
+      "what": "Captions that pop, colour or bounce word by word",
+      "engine": "partial"
+    },
+    {
+      "id": "kinetic-type",
+      "label": "Kinetic type",
+      "what": "Big animated words are the main visual: slams, stretches, type-only scenes",
+      "engine": "partial"
+    },
+    {
+      "id": "cards-callouts",
+      "label": "Cards and callouts",
+      "what": "Pop-up cards, screenshots, labels, lower thirds over the footage",
+      "engine": "yes"
+    },
+    {
+      "id": "icons-draw-on",
+      "label": "Icons and lines drawing on",
+      "what": "Arrows, underlines, circles and icons drawn on as words are said",
+      "engine": "yes"
+    },
+    {
+      "id": "motion-shapes",
+      "label": "Animated shapes and charts",
+      "what": "Moving shapes, bars, counters, charts, progress lines",
+      "engine": "partial"
+    },
+    {
+      "id": "split-screen",
+      "label": "Split screen and grids",
+      "what": "Two or more video panels at once, side by side or stacked",
+      "engine": "no"
+    },
+    {
+      "id": "zoom-punch",
+      "label": "Punch-in zooms",
+      "what": "Quick zoom-ins on a beat or a key word",
+      "engine": "partial"
+    },
+    {
+      "id": "broll-cutaways",
+      "label": "B-roll cutaways",
+      "what": "Short cutaways to other footage while the voice carries on",
+      "engine": "yes"
+    },
+    {
+      "id": "fast-montage",
+      "label": "Fast montage",
+      "what": "Many cuts under a second, often on the beat",
+      "engine": "partial"
+    },
+    {
+      "id": "transitions",
+      "label": "Designed transitions",
+      "what": "Whip pans, match cuts, morphs, glitches, masks between shots",
+      "engine": "no"
+    },
+    {
+      "id": "sound-design",
+      "label": "Sound design",
+      "what": "Whooshes, hits and pops timed to cuts and text",
+      "engine": "partial"
+    },
+    {
+      "id": "screen-ui",
+      "label": "Screen and app mockups",
+      "what": "Phone or app screens, recordings, UI elements animated in",
+      "engine": "partial"
+    },
+    {
+      "id": "cutout-collage",
+      "label": "Cut-outs and collage",
+      "what": "Person cut out of the background, stickers, paper or scrapbook layers",
+      "engine": "no"
+    },
+    {
+      "id": "text-behind-subject",
+      "label": "Text behind the subject",
+      "what": "Words placed behind the person (needs a mask)",
+      "engine": "no"
+    },
+    {
+      "id": "3d-tracking",
+      "label": "3D and tracking",
+      "what": "3D text or objects, things stuck to moving surfaces",
+      "engine": "no"
+    },
+    {
+      "id": "film-look",
+      "label": "Film looks and effects",
+      "what": "Grain, flashes, light leaks, VHS, strong colour grades",
+      "engine": "no"
+    },
+    {
+      "id": "green-screen",
+      "label": "Green screen",
+      "what": "The person over a picture, page or video background",
+      "engine": "no"
+    }
+  ]
+}

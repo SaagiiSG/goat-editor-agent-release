@@ -1,0 +1,29 @@
+# Optional extras for walk mode
+
+Read this only when the buyer asks for one of these. Commands and the `spec.json` skeleton are in `quickstart-walk.md`
+(same folder); everything here adds keys to that same spec.
+
+## Emoji, photos, graphics and CTA lockups in `spec.json`
+
+```json
+{ "emoji": [{"at": "folder", "emoji": "📁"}],
+  "photos": {"dir": "assets/photos", "items": [{"img": "x_mark.png", "kind": "mark", "slot": 0, "of": 2, "in": "file", "out": ["folder", 1.2]}]},
+  "gfx": [{"kind": "shot", "img": "s.png", "in": "file", "in_off": 0.05, "out": ["folder", 0], "dim": 0.68, "top": 300, "w": 980},
+          {"kind": "tree", "in": "file", "in_off": -0.2, "out": ["folder", 2.8], "dim": 0.68, "blue_at": "folder", "top": 250, "w": 740},
+          {"kind": "numline", "in": "file", "in_off": -0.2, "out": ["folder", 1.5], "top": 1478, "w": 680}],
+  "cta": [{"small": "Comment 💬", "big": "FOLDERS", "small_at": "ai", "big_at": "ai"}] }
+```
+
+- **B-roll cutaway** (the creator's own footage only): `"broll": {"dir": "assets/broll"}` plus gfx `{"kind": "broll", "clip": "x.mp4", "in": 2.2, "out": [4.0, 0], "shade": 0.3}`; `in`/`out` take an anchor name or plain seconds on the edited timeline, full-bleed, clip muted, voice and captions carry on, hard cut in/out, slow 1.05 push. Clips are listed in `<proj>/broll.json` (`src` file name, `in`, `dur`); put the source clips in `<proj>/work/broll_src/` and cut them with `python3 <skill>/_shared/editing/tools/prep_broll.py <proj>` (applies rotation, tone-maps HLG to SDR, 1080x1920, 30 fps, no audio, into git-ignored `assets/broll/`). Contact-sheet each clip and report what it really shows. Keep each cutaway 2-3 s with face in between (hook: face first, first cutaway after about 2 s).
+- **`bar` graphic** (bottom band like `numline`, no dim): `{"kind": "bar", "in": "mil", "in_off": -0.3, "out": ["drop", 2.2], "mark_at": "mark", "frac": 0.4, "label_left": "0", "label_right": "1M", "label_mark": "400K", "top": 1500, "w": 700}`: a track with end ticks; at `mark_at` the first `frac` turns blue (optional `fill_dur`: seconds the blue line takes to travel, a progress line) and the rest fades. Use `label_*` for the texts (a key called `left` is the x position!). `cta` may be left out of the spec (reel ends without a lockup). Emoji need a `photos.json` of emoji urls (`https://cdn.jsdelivr.net/npm/emoji-datasource-google@15.1.2/img/google/64/<codepoints>.png`) + `python3 <skill>/_shared/editing/tools/fetch_photos.py <proj>` before `build` passes lint.
+- **`icons` graphic** (bottom band, no dim; soft shadow and 7-unit strokes so it reads over busy clothing): `{"kind": "icons", "in": "read", "in_off": -0.5, "out": ["spent2", 1.3], "top": 1500, "w": 700, "vb": "0 0 600 170", "items": [{"icon": "dot", "x": 200, "y": 56, "at": "read", "delay": -0.35}, ...]}`. Each item is one icon from `mgl/lines.py ICONS` (`graph strike bubble magnifier text image code page ring dot coin arrow carrow window wline`), drawn around `x,y` (viewBox units, `s` scales it) when its `at` anchor (or seconds) is said, plus optional `delay`; `arrow` needs `x2,y2`, `carrow` also `cx,cy`, `strike` `w,h`, `window` `w,h`, `wline` `len`, `ring` `r`. Several items = one graphic that lives from `in` to `out`; use one graphic at a time in the slot. Look at `peek` frames over the real footage (thin lines vanish on stripes) before rendering. A crossed-out picture (`strike` over an icon) reads as "X is not Y".
+- **`pages` card** (several same-size screenshots flipped inside one card under the dim): gfx `{"kind": "pages", "imgs": [...], "in": 4.5, "out": [8.0, 0], "dim": 0.68, "top": 130, "w": 326, "hold": 0.8}`; the card must end above the captions (about y 1250) because captions are white.
+- **Labels (cards and callouts)**: a short text pill that pops up on a word. Copy-ready: `{"kind": "scene", "in": "<anchor>", "in_off": -0.1, "out": ["<anchor>", 1.5], "top": 285, "h": 140, "items": [{"draw": "label", "text": "...", "x": 540, "at": "<anchor>"}]}`. Keys: `text`; `x` the pill's centre on the 1080 frame (default 540); `y` (default 0); `size` font px (default 52; it shrinks until the pill is at most 840 wide; the pill is `size` × 2.3 tall, so raise the scene `h` with `size`, `h` 140 fits up to 60); `bg` (default `rgba(0,0,0,.45)`); `color` (text and outline, default `#fff`). The pill is sized to its text, in the caption font, and kept inside x 120 to 960. 1 to 3 words a label, in the buyer's own words from the clip. One label centred, or two short ones at `x` 330 and 750. Add a `pop` in `sfx` on the same anchor. A label is on screen at least 1 s and stays until `out`. Check it in the `peek` frames. `scene` takes other draws too, `chip` (a fixed 480 px pill) among them.
+- `gfx` = dim-and-draw (screenshot card, folder tree, 0-to-1 line) because the free band above the speaker's hair is only 150-250 px. Real screenshots come from `photos.json` via `tools/fetch_photos.py` (never generated; credit the source).
+
+## Two-row captions, stack, voice chain
+
+- **Two-row captions**: `captions.row2: [{"at": anchor, "n": words}]` ends the caption at that anchor and puts the last n words alone on a second, bigger row in the accent colour (`row2_px`, default 124); row 1 = the rest + the emoji. A caption holding only row-2 words joins the one before it. `break_at_stop: true` ends captions at . ? ! :. With an emoji on every row-2 caption set `emoji_chunk_gap: 1, emoji_min_gap: 1.0`. Row-2 punctuation is dropped.
+- **`stack` gfx**: cards that land one after another and stay (`items: [{img, at, off, dx, dy, w, h, rot}]`, `from` top|bottom, `sfx` tap per card, optional `dim`).
+- **Voice chain**: `"audio": {"chain": "b"}` (`mgl/audio.py CHAINS`). Its afftdn + alimiter delay the voice 29.9 ms; build_mix measures and removes it.
+- `encode` picks the bitrate so the share copy is about 47 MB.

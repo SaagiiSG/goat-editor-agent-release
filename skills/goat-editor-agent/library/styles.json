@@ -1,0 +1,1788 @@
+[
+  {
+    "id": "tiktok:6976812546196032773",
+    "platform": "tiktok",
+    "url": "https://www.tiktok.com/@colinpomeroyyy/video/6976812546196032773",
+    "creator": "colinpomeroyyy",
+    "niche": null,
+    "styles": [
+      "transitions"
+    ],
+    "effort": "medium",
+    "language": "en",
+    "posted": "2021-06-23",
+    "counts": {
+      "views": 59800000,
+      "likes": 5700000,
+      "comments": 30400,
+      "shares": 128500,
+      "saves": 266160
+    },
+    "creator_median_views": 286.5,
+    "outlier_ratio": 208726.0034904014,
+    "engagement_rate": 0.10242575250836121,
+    "why": "Motion-blur whip swaps hide cuts so outfits change in a seamless loop on a locked frame.",
+    "collected": "2026-12-29"
+  },
+  {
+    "id": "tiktok:7654634408065912086",
+    "platform": "tiktok",
+    "url": "https://www.tiktok.com/@paula_baines/video/7654634408065912086",
+    "creator": "paula_baines",
+    "niche": null,
+    "styles": [
+      "screen-ui",
+      "cards-callouts",
+      "green-screen",
+      "animated-captions"
+    ],
+    "effort": "medium",
+    "language": "en",
+    "posted": "2026-06-23",
+    "counts": {
+      "views": 3600000,
+      "likes": 4945,
+      "comments": 30,
+      "shares": 96,
+      "saves": 287
+    },
+    "creator_median_views": 511.5,
+    "outlier_ratio": 7038.123167155425,
+    "engagement_rate": 0.0014883333333333333,
+    "why": "Presenter over floating app screens and document cards, one-word captions as each step appears.",
+    "collected": "2026-12-29"
+  },
+  {
+    "id": "tiktok:7721093489886285087",
+    "platform": "tiktok",
+    "url": "https://www.tiktok.com/@colinpomeroyyy/video/7721093489886285087",
+    "creator": "colinpomeroyyy",
+    "niche": "ai-automation",
+    "styles": [
+      "cards-callouts",
+      "screen-ui",
+      "icons-draw-on",
+      "animated-captions",
+      "green-screen"
+    ],
+    "effort": "heavy",
+    "language": "en",
+    "posted": "2026-12-19",
+    "counts": {
+      "views": 1700000,
+      "likes": 2865,
+      "comments": 74,
+      "shares": 49,
+      "saves": 297
+    },
+    "creator_median_views": 286.5,
+    "outlier_ratio": 5933.68237347295,
+    "engagement_rate": 0.0019323529411764706,
+    "why": "Presenter over a designed blue grid with logo, app cards and screens, red drawn arrows and word captions.",
+    "collected": "2026-12-29"
+  },
+  {
+    "id": "tiktok:7277200695642557697",
+    "platform": "tiktok",
+    "url": "https://www.tiktok.com/@matjoez/video/7277200695642557697",
+    "creator": "matjoez",
+    "niche": null,
+    "styles": [
+      "transitions",
+      "fast-montage"
+    ],
+    "effort": "medium",
+    "language": null,
+    "posted": "2023-09-10",
+    "counts": {
+      "views": 968400,
+      "likes": 165500,
+      "comments": 379,
+      "shares": 6604,
+      "saves": 17182
+    },
+    "creator_median_views": 384,
+    "outlier_ratio": 2521.875,
+    "engagement_rate": 0.19585398595621645,
+    "why": "Match cuts through a camera screen, each cut lands on a similar shape in a new shot.",
+    "collected": "2026-12-29"
+  },
+  {
+    "id": "tiktok:7560800561214393622",
+    "platform": "tiktok",
+    "url": "https://www.tiktok.com/@promogen.app/video/7560800561214393622",
+    "creator": "promogen.app",
+    "niche": null,
+    "styles": [
+      "screen-ui",
+      "3d-tracking"
+    ],
+    "effort": "medium",
+    "language": null,
+    "posted": "2025-10-13",
+    "counts": {
+      "views": 422100,
+      "likes": 16500,
+      "comments": 78,
+      "shares": 1508,
+      "saves": 11810
+    },
+    "creator_median_views": 330.5,
+    "outlier_ratio": 1277.1558245083206,
+    "engagement_rate": 0.07082681828950485,
+    "why": "Tool screen recording, then a 3D phone render floats and rotates over a colour backdrop.",
+    "collected": "2026-12-29"
+  },
+  {
+    "id": "tiktok:7537037170800856342",
+    "platform": "tiktok",
+    "url": "https://www.tiktok.com/@promogen.app/video/7537037170800856342",
+    "creator": "promogen.app",
+    "niche": null,
+    "styles": [
+      "screen-ui",
+      "3d-tracking"
+    ],
+    "effort": "medium",
+    "language": null,
+    "posted": "2025-08-10",
+    "counts": {
+      "views": 343300,
+      "likes": 13000,
+      "comments": 73,
+      "shares": 996,
+      "saves": 9301
+    },
+    "creator_median_views": 330.5,
+    "outlier_ratio": 1038.7291981845688,
+    "engagement_rate": 0.0680745703466356,
+    "why": "Tool screen recording, then a 3D phone render floats and tilts in a dark studio look.",
+    "collected": "2026-12-29"
+  },
+  {
+    "id": "tiktok:7345980084869811462",
+    "platform": "tiktok",
+    "url": "https://www.tiktok.com/@tmsproductions_/video/7345980084869811462",
+    "creator": "tmsproductions_",
+    "niche": null,
+    "styles": [
+      "cards-callouts",
+      "screen-ui",
+      "kinetic-type",
+      "broll-cutaways"
+    ],
+    "effort": "medium",
+    "language": "en",
+    "posted": "2024-03-13",
+    "counts": {
+      "views": 345800,
+      "likes": 25100,
+      "comments": 108,
+      "shares": 1982,
+      "saves": 19185
+    },
+    "creator_median_views": 567.5,
+    "outlier_ratio": 609.3392070484582,
+    "engagement_rate": 0.1341093117408907,
+    "why": "Talking head with slam-in title card, floating UI panel, screen cutaways and a big serif stat word.",
+    "collected": "2026-12-29"
+  },
+  {
+    "id": "tiktok:7481458923233463607",
+    "platform": "tiktok",
+    "url": "https://www.tiktok.com/@kate.telek/video/7481458923233463607",
+    "creator": "kate.telek",
+    "niche": null,
+    "styles": [
+      "broll-cutaways",
+      "transitions"
+    ],
+    "effort": "medium",
+    "language": "en",
+    "posted": "2025-03-14",
+    "counts": {
+      "views": 4100000,
+      "likes": 167900,
+      "comments": 721,
+      "shares": 3227,
+      "saves": 12523
+    },
+    "creator_median_views": 9511,
+    "outlier_ratio": 431.0798023341394,
+    "engagement_rate": 0.044968536585365856,
+    "why": "Behind-the-scenes shots cut to clean macro product clips with flash-style transitions under a fixed title.",
+    "collected": "2026-12-29"
+  },
+  {
+    "id": "instagram:DY7ESgsTU8j",
+    "platform": "instagram",
+    "url": "https://www.instagram.com/reel/DY7ESgsTU8j/",
+    "creator": "motionbyakash",
+    "niche": null,
+    "styles": [
+      "broll-cutaways",
+      "animated-captions",
+      "cards-callouts"
+    ],
+    "effort": "medium",
+    "language": "en",
+    "posted": "2026-05-29",
+    "counts": {
+      "views": 5500000,
+      "likes": 783,
+      "comments": 45,
+      "shares": null,
+      "saves": null
+    },
+    "creator_median_views": 15200,
+    "outlier_ratio": 361.8421052631579,
+    "engagement_rate": 0.00015054545454545456,
+    "why": "Talking head with boxed captions, cutaways to desk and AE screen, and a storyboard card in the opener.",
+    "collected": "2026-12-29"
+  },
+  {
+    "id": "tiktok:7598199956461194517",
+    "platform": "tiktok",
+    "url": "https://www.tiktok.com/@justinserran/video/7598199956461194517",
+    "creator": "justinserran",
+    "niche": "electronics",
+    "styles": [
+      "broll-cutaways",
+      "cards-callouts",
+      "animated-captions"
+    ],
+    "effort": "medium",
+    "language": "en",
+    "posted": "2026-01-22",
+    "counts": {
+      "views": 1900000,
+      "likes": 913,
+      "comments": 17,
+      "shares": 76,
+      "saves": 117
+    },
+    "creator_median_views": 6795.5,
+    "outlier_ratio": 279.59679199470236,
+    "engagement_rate": 0.0005910526315789473,
+    "why": "Event and product cutaways with logo overlays and small captions around a seated talking head.",
+    "collected": "2026-12-29"
+  },
+  {
+    "id": "tiktok:7710329185599982855",
+    "platform": "tiktok",
+    "url": "https://www.tiktok.com/@kate.telek/video/7710329185599982855",
+    "creator": "kate.telek",
+    "niche": "electronics",
+    "styles": [
+      "broll-cutaways",
+      "cards-callouts",
+      "transitions"
+    ],
+    "effort": "medium",
+    "language": "en",
+    "posted": "2026-11-20",
+    "counts": {
+      "views": 1500000,
+      "likes": 358,
+      "comments": 5,
+      "shares": 7,
+      "saves": 71
+    },
+    "creator_median_views": 6751,
+    "outlier_ratio": 222.18930528810546,
+    "engagement_rate": 0.000294,
+    "why": "Handheld set shots cut to bright macro product clips with a fixed title and small label.",
+    "collected": "2026-12-29"
+  },
+  {
+    "id": "tiktok:7466124919537929478",
+    "platform": "tiktok",
+    "url": "https://www.tiktok.com/@kate.telek/video/7466124919537929478",
+    "creator": "kate.telek",
+    "niche": null,
+    "styles": [
+      "transitions",
+      "cards-callouts"
+    ],
+    "effort": "medium",
+    "language": "en",
+    "posted": "2025-01-31",
+    "counts": {
+      "views": 1800000,
+      "likes": 63700,
+      "comments": 555,
+      "shares": 8917,
+      "saves": 48781
+    },
+    "creator_median_views": 9511,
+    "outlier_ratio": 189.25454736620756,
+    "engagement_rate": 0.06775166666666667,
+    "why": "Hidden-cut product swap shown shot by shot, with fixed step labels over the phone setup.",
+    "collected": "2026-12-29"
+  },
+  {
+    "id": "tiktok:7140969720718560514",
+    "platform": "tiktok",
+    "url": "https://www.tiktok.com/@zander_whitehurst/video/7140969720718560514",
+    "creator": "zander_whitehurst",
+    "niche": "agency-web",
+    "styles": [
+      "screen-ui",
+      "animated-captions",
+      "zoom-punch"
+    ],
+    "effort": "medium",
+    "language": "en",
+    "posted": "2022-09-08",
+    "counts": {
+      "views": 1800000,
+      "likes": 177200,
+      "comments": 330,
+      "shares": 1397,
+      "saves": 21592
+    },
+    "creator_median_views": 11129,
+    "outlier_ratio": 161.7395992452152,
+    "engagement_rate": 0.11139944444444444,
+    "why": "Talking head opener with boxed word text, Figma screen recording and a keyboard close-up.",
+    "collected": "2026-12-29"
+  },
+  {
+    "id": "tiktok:7260828484627418394",
+    "platform": "tiktok",
+    "url": "https://www.tiktok.com/@madt.studio/video/7260828484627418394",
+    "creator": "madt.studio",
+    "niche": "travel",
+    "styles": [
+      "motion-shapes",
+      "fast-montage"
+    ],
+    "effort": "medium",
+    "language": "en",
+    "posted": "2023-07-28",
+    "counts": {
+      "views": 221600,
+      "likes": 11600,
+      "comments": 113,
+      "shares": 801,
+      "saves": 1989
+    },
+    "creator_median_views": 1908.5,
+    "outlier_ratio": 116.11212994498297,
+    "engagement_rate": 0.06544675090252708,
+    "why": "A boxed loading-bar title opens the video, then short cinematic drone shots cut together.",
+    "collected": "2026-12-29"
+  },
+  {
+    "id": "tiktok:7280229310965992736",
+    "platform": "tiktok",
+    "url": "https://www.tiktok.com/@madt.studio/video/7280229310965992736",
+    "creator": "madt.studio",
+    "niche": null,
+    "styles": [
+      "motion-shapes",
+      "fast-montage",
+      "film-look"
+    ],
+    "effort": "medium",
+    "language": "en",
+    "posted": "2023-09-18",
+    "counts": {
+      "views": 152400,
+      "likes": 10700,
+      "comments": 121,
+      "shares": 495,
+      "saves": 1482
+    },
+    "creator_median_views": 1908.5,
+    "outlier_ratio": 79.85328792245218,
+    "engagement_rate": 0.0839763779527559,
+    "why": "Loading-bar title with a yellow flash opens, then FPV shots cut in fast.",
+    "collected": "2026-12-29"
+  },
+  {
+    "id": "tiktok:7568150592942509326",
+    "platform": "tiktok",
+    "url": "https://www.tiktok.com/@graphikarim/video/7568150592942509326",
+    "creator": "graphikarim",
+    "niche": null,
+    "styles": [
+      "kinetic-type",
+      "film-look"
+    ],
+    "effort": "heavy",
+    "language": "en",
+    "posted": "2025-11-02",
+    "counts": {
+      "views": 173000,
+      "likes": 5571,
+      "comments": 18,
+      "shares": 1057,
+      "saves": 3456
+    },
+    "creator_median_views": 2180,
+    "outlier_ratio": 79.35779816513761,
+    "engagement_rate": 0.058393063583815026,
+    "why": "Huge stacked words fill the frame on grainy black and red paper-texture backgrounds.",
+    "collected": "2026-12-29"
+  },
+  {
+    "id": "tiktok:7570075590187830550",
+    "platform": "tiktok",
+    "url": "https://www.tiktok.com/@paula_baines/video/7570075590187830550",
+    "creator": "paula_baines",
+    "niche": "creative",
+    "styles": [
+      "kinetic-type",
+      "3d-tracking",
+      "motion-shapes"
+    ],
+    "effort": "heavy",
+    "language": "en",
+    "posted": "2025-11-07",
+    "counts": {
+      "views": 36400,
+      "likes": 2816,
+      "comments": 67,
+      "shares": 156,
+      "saves": 1063
+    },
+    "creator_median_views": 511.5,
+    "outlier_ratio": 71.16324535679374,
+    "engagement_rate": 0.11269230769230769,
+    "why": "Typography reel with 3D letters, bursts and shapes on big colour backgrounds.",
+    "collected": "2026-12-29"
+  },
+  {
+    "id": "instagram:Dcs-MiOpO2V",
+    "platform": "instagram",
+    "url": "https://www.instagram.com/reel/Dcs-MiOpO2V/",
+    "creator": "yuk.aji",
+    "niche": "creative",
+    "styles": [
+      "kinetic-type",
+      "motion-shapes",
+      "icons-draw-on",
+      "film-look"
+    ],
+    "effort": "heavy",
+    "language": "en",
+    "posted": "2026-08-31",
+    "counts": {
+      "views": 991000,
+      "likes": 59000,
+      "comments": 1761,
+      "shares": null,
+      "saves": null
+    },
+    "creator_median_views": 16500,
+    "outlier_ratio": 60.06060606060606,
+    "engagement_rate": 0.06131281533804238,
+    "why": "Huge type, flower cut-outs, construction grids, handles and pixel textures animate through the whole piece.",
+    "collected": "2026-12-29"
+  },
+  {
+    "id": "tiktok:7702160408135617825",
+    "platform": "tiktok",
+    "url": "https://www.tiktok.com/@paula_baines/video/7702160408135617825",
+    "creator": "paula_baines",
+    "niche": null,
+    "styles": [
+      "screen-ui",
+      "broll-cutaways",
+      "green-screen"
+    ],
+    "effort": "medium",
+    "language": "en",
+    "posted": "2026-10-29",
+    "counts": {
+      "views": 30000,
+      "likes": 3482,
+      "comments": 29,
+      "shares": 253,
+      "saves": 2959
+    },
+    "creator_median_views": 511.5,
+    "outlier_ratio": 58.651026392961874,
+    "engagement_rate": 0.2241,
+    "why": "Presenter cut out over After Effects screen recordings, with a bold title card and small captions.",
+    "collected": "2026-12-29"
+  },
+  {
+    "id": "tiktok:7290514143206051080",
+    "platform": "tiktok",
+    "url": "https://www.tiktok.com/@takumi.shyegun/video/7290514143206051080",
+    "creator": "takumi.shyegun",
+    "niche": null,
+    "styles": [
+      "animated-captions",
+      "icons-draw-on",
+      "motion-shapes",
+      "film-look"
+    ],
+    "effort": "medium",
+    "language": "en",
+    "posted": "2023-10-16",
+    "counts": {
+      "views": 429800,
+      "likes": 52900,
+      "comments": 409,
+      "shares": 518,
+      "saves": 7394
+    },
+    "creator_median_views": 7329.5,
+    "outlier_ratio": 58.639743502285285,
+    "engagement_rate": 0.14244067007910657,
+    "why": "Talking head with yellow box captions, drawn arrows, a 4K bar graphic, timer counter and a glow transition.",
+    "collected": "2026-12-29"
+  },
+  {
+    "id": "tiktok:7699109034703604999",
+    "platform": "tiktok",
+    "url": "https://www.tiktok.com/@kate.telek/video/7699109034703604999",
+    "creator": "kate.telek",
+    "niche": null,
+    "styles": [
+      "cards-callouts",
+      "split-screen",
+      "broll-cutaways"
+    ],
+    "effort": "medium",
+    "language": "en",
+    "posted": "2026-10-21",
+    "counts": {
+      "views": 385100,
+      "likes": 5543,
+      "comments": 52,
+      "shares": 758,
+      "saves": 2238
+    },
+    "creator_median_views": 6751,
+    "outlier_ratio": 57.04340097763294,
+    "engagement_rate": 0.02230849130096079,
+    "why": "Product vlog clips with pop-up feature labels, stacked three-panel grids and a comment call-to-action.",
+    "collected": "2026-12-29"
+  },
+  {
+    "id": "tiktok:7265490980898360581",
+    "platform": "tiktok",
+    "url": "https://www.tiktok.com/@tmsproductions_/video/7265490980898360581",
+    "creator": "tmsproductions_",
+    "niche": null,
+    "styles": [
+      "broll-cutaways",
+      "kinetic-type",
+      "cards-callouts",
+      "transitions"
+    ],
+    "effort": "medium",
+    "language": "en",
+    "posted": "2023-08-10",
+    "counts": {
+      "views": 32200,
+      "likes": 1747,
+      "comments": 28,
+      "shares": 63,
+      "saves": 244
+    },
+    "creator_median_views": 567.5,
+    "outlier_ratio": 56.74008810572687,
+    "engagement_rate": 0.06465838509316771,
+    "why": "Talking head cutting to framed b-roll on a dark texture, with a logo pop-in and serif title text.",
+    "collected": "2026-12-29"
+  },
+  {
+    "id": "tiktok:7511716113676242198",
+    "platform": "tiktok",
+    "url": "https://www.tiktok.com/@thesocialcreativesclub/video/7511716113676242198",
+    "creator": "thesocialcreativesclub",
+    "niche": null,
+    "styles": [
+      "icons-draw-on",
+      "cards-callouts",
+      "animated-captions",
+      "transitions",
+      "film-look"
+    ],
+    "effort": "medium",
+    "language": "en",
+    "posted": "2025-06-03",
+    "counts": {
+      "views": 101500,
+      "likes": 3931,
+      "comments": 770,
+      "shares": 472,
+      "saves": 2234
+    },
+    "creator_median_views": 2157.5,
+    "outlier_ratio": 47.04519119351101,
+    "engagement_rate": 0.07297536945812808,
+    "why": "Talking head with hand-drawn arrows and doodles, handwritten captions, a viewfinder glitch and pop-up course cards.",
+    "collected": "2026-12-29"
+  },
+  {
+    "id": "tiktok:7699991165835382039",
+    "platform": "tiktok",
+    "url": "https://www.tiktok.com/@viegasestudio/video/7699991165835382039",
+    "creator": "viegasestudio",
+    "niche": "ai-automation",
+    "styles": [
+      "cards-callouts",
+      "screen-ui",
+      "animated-captions",
+      "kinetic-type"
+    ],
+    "effort": "medium",
+    "language": "es",
+    "posted": "2026-10-23",
+    "counts": {
+      "views": 59000,
+      "likes": 3622,
+      "comments": 967,
+      "shares": 393,
+      "saves": 2611
+    },
+    "creator_median_views": 1490,
+    "outlier_ratio": 39.59731543624161,
+    "engagement_rate": 0.1286949152542373,
+    "why": "Talking head with animated list cards, floating app screens, big number pops and a thumbnail card.",
+    "collected": "2026-12-29"
+  },
+  {
+    "id": "tiktok:7244157460565495042",
+    "platform": "tiktok",
+    "url": "https://www.tiktok.com/@zander_whitehurst/video/7244157460565495042",
+    "creator": "zander_whitehurst",
+    "niche": null,
+    "styles": [
+      "animated-captions",
+      "screen-ui",
+      "broll-cutaways"
+    ],
+    "effort": "medium",
+    "language": "en",
+    "posted": "2023-06-13",
+    "counts": {
+      "views": 390600,
+      "likes": 20900,
+      "comments": 87,
+      "shares": 1428,
+      "saves": 14343
+    },
+    "creator_median_views": 11129,
+    "outlier_ratio": 35.0974930362117,
+    "engagement_rate": 0.09410650281618023,
+    "why": "Talking head with bold word-by-word captions, cutting to screen recordings of the Framer result.",
+    "collected": "2026-12-29"
+  },
+  {
+    "id": "tiktok:7679373431309159712",
+    "platform": "tiktok",
+    "url": "https://www.tiktok.com/@paula_baines/video/7679373431309159712",
+    "creator": "paula_baines",
+    "niche": "creative",
+    "styles": [
+      "motion-shapes",
+      "kinetic-type",
+      "3d-tracking"
+    ],
+    "effort": "medium",
+    "language": "en",
+    "posted": "2026-08-29",
+    "counts": {
+      "views": 17700,
+      "likes": 2271,
+      "comments": 17,
+      "shares": 66,
+      "saves": 625
+    },
+    "creator_median_views": 511.5,
+    "outlier_ratio": 34.604105571847505,
+    "engagement_rate": 0.16830508474576272,
+    "why": "Showreel of stylised 3D and type graphics, each scene a new designed look on a laptop screen.",
+    "collected": "2026-12-29"
+  },
+  {
+    "id": "tiktok:7707765641670872338",
+    "platform": "tiktok",
+    "url": "https://www.tiktok.com/@kate.telek/video/7707765641670872338",
+    "creator": "kate.telek",
+    "niche": null,
+    "styles": [
+      "animated-captions",
+      "cards-callouts",
+      "screen-ui"
+    ],
+    "effort": "medium",
+    "language": "en",
+    "posted": "2026-11-13",
+    "counts": {
+      "views": 225900,
+      "likes": 485,
+      "comments": 4,
+      "shares": 7,
+      "saves": 126
+    },
+    "creator_median_views": 6751,
+    "outlier_ratio": 33.46170937638868,
+    "engagement_rate": 0.0027534307215582115,
+    "why": "Talking head with word captions, with phone and app screen panels popping in over the footage.",
+    "collected": "2026-12-29"
+  },
+  {
+    "id": "tiktok:7303138083166227720",
+    "platform": "tiktok",
+    "url": "https://www.tiktok.com/@__diditee__/video/7303138083166227720",
+    "creator": "__diditee__",
+    "niche": "restaurant-cafe",
+    "styles": [
+      "broll-cutaways",
+      "kinetic-type",
+      "fast-montage",
+      "film-look"
+    ],
+    "effort": "medium",
+    "language": "en",
+    "posted": "2023-11-19",
+    "counts": {
+      "views": 2000000,
+      "likes": 53900,
+      "comments": 95,
+      "shares": 318,
+      "saves": 3162
+    },
+    "creator_median_views": 84400,
+    "outlier_ratio": 23.696682464454977,
+    "engagement_rate": 0.0287375,
+    "why": "Behind-the-scenes opener with bold text, then fast glossy product shots with flying ingredients and flames.",
+    "collected": "2026-12-29"
+  },
+  {
+    "id": "tiktok:7286861627985612074",
+    "platform": "tiktok",
+    "url": "https://www.tiktok.com/@adamwienckowski_/video/7286861627985612074",
+    "creator": "adamwienckowski_",
+    "niche": null,
+    "styles": [
+      "animated-captions",
+      "cutout-collage",
+      "screen-ui",
+      "transitions"
+    ],
+    "effort": "medium",
+    "language": "en",
+    "posted": "2023-10-06",
+    "counts": {
+      "views": 313400,
+      "likes": 13600,
+      "comments": 78,
+      "shares": 1377,
+      "saves": 8759
+    },
+    "creator_median_views": 14350,
+    "outlier_ratio": 21.8397212543554,
+    "engagement_rate": 0.07598596043395023,
+    "why": "Bold word-by-word captions, paper-cutout clip demo and phone screens for a whip-pan lesson.",
+    "collected": "2026-12-29"
+  },
+  {
+    "id": "tiktok:7690587930913524999",
+    "platform": "tiktok",
+    "url": "https://www.tiktok.com/@justinserran/video/7690587930913524999",
+    "creator": "justinserran",
+    "niche": null,
+    "styles": [
+      "green-screen",
+      "kinetic-type",
+      "film-look",
+      "cards-callouts",
+      "transitions"
+    ],
+    "effort": "medium",
+    "language": "en",
+    "posted": "2026-09-28",
+    "counts": {
+      "views": 147200,
+      "likes": 998,
+      "comments": 4,
+      "shares": 7,
+      "saves": 37
+    },
+    "creator_median_views": 6795.5,
+    "outlier_ratio": 21.661393569273784,
+    "engagement_rate": 0.007105978260869565,
+    "why": "Glitchy tutorial-loading intro, glowing keyframe text, mask cut-outs and sponsor card over green screen.",
+    "collected": "2026-12-29"
+  },
+  {
+    "id": "tiktok:7702620779518643478",
+    "platform": "tiktok",
+    "url": "https://www.tiktok.com/@viegasestudio/video/7702620779518643478",
+    "creator": "viegasestudio",
+    "niche": "ai-automation",
+    "styles": [
+      "cards-callouts",
+      "animated-captions",
+      "kinetic-type",
+      "motion-shapes"
+    ],
+    "effort": "medium",
+    "language": "es",
+    "posted": "2026-10-31",
+    "counts": {
+      "views": 29900,
+      "likes": 1011,
+      "comments": 628,
+      "shares": 224,
+      "saves": 774
+    },
+    "creator_median_views": 1490,
+    "outlier_ratio": 20.06711409395973,
+    "engagement_rate": 0.08819397993311037,
+    "why": "Talking head with big orange word captions, clock and workflow cards, and a screen-card grid.",
+    "collected": "2026-12-29"
+  },
+  {
+    "id": "tiktok:7485694525906816279",
+    "platform": "tiktok",
+    "url": "https://www.tiktok.com/@jonny.visualss/video/7485694525906816279",
+    "creator": "jonny.visualss",
+    "niche": null,
+    "styles": [
+      "3d-tracking",
+      "transitions",
+      "broll-cutaways"
+    ],
+    "effort": "medium",
+    "language": "en",
+    "posted": "2025-03-25",
+    "counts": {
+      "views": 11700,
+      "likes": 660,
+      "comments": 41,
+      "shares": 46,
+      "saves": 135
+    },
+    "creator_median_views": 839,
+    "outlier_ratio": 13.945172824791419,
+    "engagement_rate": 0.07538461538461538,
+    "why": "Building split into floating 3D slabs, then whip-pan travel cuts between landmarks.",
+    "collected": "2026-12-29"
+  },
+  {
+    "id": "tiktok:7713674513321430295",
+    "platform": "tiktok",
+    "url": "https://www.tiktok.com/@justdodani/video/7713674513321430295",
+    "creator": "justdodani",
+    "niche": null,
+    "styles": [
+      "animated-captions",
+      "transitions",
+      "broll-cutaways",
+      "film-look"
+    ],
+    "effort": "medium",
+    "language": "en",
+    "posted": "2026-11-29",
+    "counts": {
+      "views": 44500,
+      "likes": 6915,
+      "comments": 110,
+      "shares": 418,
+      "saves": 1285
+    },
+    "creator_median_views": 3306,
+    "outlier_ratio": 13.460375075620085,
+    "engagement_rate": 0.19613483146067415,
+    "why": "Big tilted word captions over smooth moving-camera shots that flow from desk into car.",
+    "collected": "2026-12-29"
+  },
+  {
+    "id": "tiktok:7612011686697995541",
+    "platform": "tiktok",
+    "url": "https://www.tiktok.com/@valeri_visuals/video/7612011686697995541",
+    "creator": "valeri_visuals",
+    "niche": null,
+    "styles": [
+      "kinetic-type",
+      "3d-tracking"
+    ],
+    "effort": "heavy",
+    "language": "en",
+    "posted": "2026-02-28",
+    "counts": {
+      "views": 18600,
+      "likes": 625,
+      "comments": 8,
+      "shares": 39,
+      "saves": 344
+    },
+    "creator_median_views": 1673,
+    "outlier_ratio": 11.117752540346682,
+    "engagement_rate": 0.0546236559139785,
+    "why": "Spiral 3D text spins into frame on a tracked monitor, with a before/after hook line.",
+    "collected": "2026-12-29"
+  },
+  {
+    "id": "tiktok:7694048517156834593",
+    "platform": "tiktok",
+    "url": "https://www.tiktok.com/@designbyjake/video/7694048517156834593",
+    "creator": "designbyjake",
+    "niche": null,
+    "styles": [
+      "kinetic-type",
+      "3d-tracking",
+      "screen-ui"
+    ],
+    "effort": "heavy",
+    "language": "en",
+    "posted": "2026-10-07",
+    "counts": {
+      "views": 13800,
+      "likes": 1743,
+      "comments": 14,
+      "shares": 51,
+      "saves": 497
+    },
+    "creator_median_views": 1246,
+    "outlier_ratio": 11.075441412520064,
+    "engagement_rate": 0.16702898550724637,
+    "why": "Layered type animations are shown in After Effects, then placed on tracked city billboards at night.",
+    "collected": "2026-12-29"
+  },
+  {
+    "id": "instagram:DhUqCoRzG3N",
+    "platform": "instagram",
+    "url": "https://www.instagram.com/reel/DhUqCoRzG3N/",
+    "creator": "motionbyakash",
+    "niche": null,
+    "styles": [
+      "motion-shapes",
+      "kinetic-type",
+      "sound-design"
+    ],
+    "effort": "heavy",
+    "language": "en",
+    "posted": "2026-12-23",
+    "counts": {
+      "views": 139000,
+      "likes": 1945,
+      "comments": 2200,
+      "shares": null,
+      "saves": null
+    },
+    "creator_median_views": 13500,
+    "outlier_ratio": 10.296296296296296,
+    "engagement_rate": 0.029820143884892087,
+    "why": "Designed waveform panels with moving playhead and sound names, title headline held on blurred footage.",
+    "collected": "2026-12-29"
+  },
+  {
+    "id": "tiktok:7468963557619600662",
+    "platform": "tiktok",
+    "url": "https://www.tiktok.com/@madt.studio/video/7468963557619600662",
+    "creator": "madt.studio",
+    "niche": "travel",
+    "styles": [
+      "3d-tracking",
+      "kinetic-type",
+      "split-screen"
+    ],
+    "effort": "heavy",
+    "language": "en",
+    "posted": "2025-02-08",
+    "counts": {
+      "views": 18700,
+      "likes": 1059,
+      "comments": 13,
+      "shares": 41,
+      "saves": 298
+    },
+    "creator_median_views": 1908.5,
+    "outlier_ratio": 9.798270893371757,
+    "engagement_rate": 0.07545454545454545,
+    "why": "Place names built into drone footage as 3D text, shown in a grid of clips.",
+    "collected": "2026-12-29"
+  },
+  {
+    "id": "instagram:DhAy3_Zzgku",
+    "platform": "instagram",
+    "url": "https://www.instagram.com/reel/DhAy3_Zzgku/",
+    "creator": "motionbyakash",
+    "niche": null,
+    "styles": [
+      "screen-ui",
+      "cards-callouts",
+      "film-look"
+    ],
+    "effort": "medium",
+    "language": "en",
+    "posted": "2026-12-16",
+    "counts": {
+      "views": 129000,
+      "likes": 2153,
+      "comments": 91,
+      "shares": null,
+      "saves": null
+    },
+    "creator_median_views": 13500,
+    "outlier_ratio": 9.555555555555555,
+    "engagement_rate": 0.017395348837209303,
+    "why": "Glowing water loop with an animated effect-stack card, cursor clicks and an AE icon over the whole clip.",
+    "collected": "2026-12-29"
+  },
+  {
+    "id": "instagram:DBUFKIFIGb5",
+    "platform": "instagram",
+    "url": "https://www.instagram.com/reel/DBUFKIFIGb5/",
+    "creator": "motion.crt",
+    "niche": null,
+    "styles": [
+      "transitions",
+      "kinetic-type",
+      "motion-shapes"
+    ],
+    "effort": "heavy",
+    "language": "en",
+    "posted": "2024-10-19",
+    "counts": {
+      "views": 43300,
+      "likes": 24,
+      "comments": 2,
+      "shares": null,
+      "saves": null
+    },
+    "creator_median_views": 4678,
+    "outlier_ratio": 9.256092347156905,
+    "engagement_rate": 0.0006004618937644341,
+    "why": "Illustrated 2D scenes spin and morph into each other, ending on a big text and logo card.",
+    "collected": "2026-12-29"
+  },
+  {
+    "id": "tiktok:7719885962712583463",
+    "platform": "tiktok",
+    "url": "https://www.tiktok.com/@thesocialcreativesclub/video/7719885962712583463",
+    "creator": "thesocialcreativesclub",
+    "niche": "creative",
+    "styles": [
+      "cards-callouts",
+      "split-screen"
+    ],
+    "effort": "medium",
+    "language": "en",
+    "posted": "2026-12-16",
+    "counts": {
+      "views": 17800,
+      "likes": 1144,
+      "comments": 49,
+      "shares": 97,
+      "saves": 665
+    },
+    "creator_median_views": 1938,
+    "outlier_ratio": 9.184726522187823,
+    "engagement_rate": 0.1098314606741573,
+    "why": "Countdown-timer inset panels and Shot 1/2/3 label text over a wide room shot.",
+    "collected": "2026-12-29"
+  },
+  {
+    "id": "instagram:Db_UQu2RRMF",
+    "platform": "instagram",
+    "url": "https://www.instagram.com/reel/Db_UQu2RRMF/",
+    "creator": "rick.motion_",
+    "niche": null,
+    "styles": [
+      "screen-ui",
+      "transitions",
+      "broll-cutaways"
+    ],
+    "effort": "medium",
+    "language": "pt",
+    "posted": "2026-08-13",
+    "counts": {
+      "views": 10400,
+      "likes": 482,
+      "comments": 7,
+      "shares": null,
+      "saves": null
+    },
+    "creator_median_views": 1159,
+    "outlier_ratio": 8.9732528041415,
+    "engagement_rate": 0.04701923076923077,
+    "why": "Animated tracker map UI with alerts, a warp-tunnel transition, then AI-made hero clips.",
+    "collected": "2026-12-29"
+  },
+  {
+    "id": "tiktok:7468359615470652694",
+    "platform": "tiktok",
+    "url": "https://www.tiktok.com/@madt.studio/video/7468359615470652694",
+    "creator": "madt.studio",
+    "niche": null,
+    "styles": [
+      "split-screen",
+      "fast-montage"
+    ],
+    "effort": "medium",
+    "language": null,
+    "posted": "2025-02-06",
+    "counts": {
+      "views": 16600,
+      "likes": 697,
+      "comments": 17,
+      "shares": 52,
+      "saves": 102
+    },
+    "creator_median_views": 1908.5,
+    "outlier_ratio": 8.697930311763164,
+    "engagement_rate": 0.052289156626506024,
+    "why": "Stacked two-panel versus layout with label boxes, quick cuts between drone clips.",
+    "collected": "2026-12-29"
+  },
+  {
+    "id": "tiktok:7621326383050018061",
+    "platform": "tiktok",
+    "url": "https://www.tiktok.com/@graphikarim/video/7621326383050018061",
+    "creator": "graphikarim",
+    "niche": "creative",
+    "styles": [
+      "kinetic-type",
+      "film-look"
+    ],
+    "effort": "heavy",
+    "language": "en",
+    "posted": "2026-03-25",
+    "counts": {
+      "views": 16000,
+      "likes": 516,
+      "comments": 2,
+      "shares": 77,
+      "saves": 209
+    },
+    "creator_median_views": 2180,
+    "outlier_ratio": 7.339449541284404,
+    "engagement_rate": 0.05025,
+    "why": "Huge stacked words slam in on bold colour or black cards with grain and torn-paper strips.",
+    "collected": "2026-12-29"
+  },
+  {
+    "id": "tiktok:7719939150987808008",
+    "platform": "tiktok",
+    "url": "https://www.tiktok.com/@duekneel/video/7719939150987808008",
+    "creator": "duekneel",
+    "niche": "ai-automation",
+    "styles": [
+      "screen-ui",
+      "animated-captions",
+      "broll-cutaways"
+    ],
+    "effort": "medium",
+    "language": "en",
+    "posted": "2026-12-16",
+    "counts": {
+      "views": 22600,
+      "likes": 1988,
+      "comments": 27,
+      "shares": 175,
+      "saves": 1336
+    },
+    "creator_median_views": 3209,
+    "outlier_ratio": 7.0426924275475224,
+    "engagement_rate": 0.15601769911504426,
+    "why": "Talking head cuts to app mockups and timeline demos, with bold centred word captions.",
+    "collected": "2026-12-29"
+  },
+  {
+    "id": "tiktok:7687709014980906262",
+    "platform": "tiktok",
+    "url": "https://www.tiktok.com/@justdodani/video/7687709014980906262",
+    "creator": "justdodani",
+    "niche": "creative",
+    "styles": [
+      "film-look",
+      "fast-montage",
+      "broll-cutaways"
+    ],
+    "effort": "medium",
+    "language": null,
+    "posted": "2026-09-20",
+    "counts": {
+      "views": 21300,
+      "likes": 2898,
+      "comments": 37,
+      "shares": 165,
+      "saves": 944
+    },
+    "creator_median_views": 3306,
+    "outlier_ratio": 6.442831215970962,
+    "engagement_rate": 0.18985915492957747,
+    "why": "Dark warm-graded cinematic shots with hard cuts between detail close-ups and a script screen.",
+    "collected": "2026-12-29"
+  },
+  {
+    "id": "instagram:Dcdm8EeouNl",
+    "platform": "instagram",
+    "url": "https://www.instagram.com/reel/Dcdm8EeouNl/",
+    "creator": "motionbystaki",
+    "niche": "ai-automation",
+    "styles": [
+      "motion-shapes",
+      "kinetic-type",
+      "screen-ui",
+      "cards-callouts"
+    ],
+    "effort": "heavy",
+    "language": "en",
+    "posted": "2026-08-25",
+    "counts": {
+      "views": 13200,
+      "likes": 622,
+      "comments": 35,
+      "shares": null,
+      "saves": null
+    },
+    "creator_median_views": 2189,
+    "outlier_ratio": 6.030150753768845,
+    "engagement_rate": 0.049772727272727274,
+    "why": "Dark UI promo: icon nodes on drawn lines, floating app cards, glowing counter, centred title lines.",
+    "collected": "2026-12-29"
+  },
+  {
+    "id": "instagram:DXhdiikkZQ0",
+    "platform": "instagram",
+    "url": "https://www.instagram.com/reel/DXhdiikkZQ0/",
+    "creator": "yuk.aji",
+    "niche": "creative",
+    "styles": [
+      "motion-shapes",
+      "transitions"
+    ],
+    "effort": "heavy",
+    "language": "en",
+    "posted": "2026-04-24",
+    "counts": {
+      "views": 94700,
+      "likes": 7342,
+      "comments": 86,
+      "shares": null,
+      "saves": null
+    },
+    "creator_median_views": 16500,
+    "outlier_ratio": 5.739393939393939,
+    "engagement_rate": 0.07843717001055966,
+    "why": "Flat geometric shapes morph and rotate on the beat in a bold red, blue and lilac palette.",
+    "collected": "2026-12-29"
+  },
+  {
+    "id": "instagram:DRKRT6QkoOw",
+    "platform": "instagram",
+    "url": "https://www.instagram.com/reel/DRKRT6QkoOw/",
+    "creator": "aescripts",
+    "niche": null,
+    "styles": [
+      "film-look",
+      "zoom-punch",
+      "screen-ui",
+      "kinetic-type"
+    ],
+    "effort": "medium",
+    "language": "en",
+    "posted": "2025-11-17",
+    "counts": {
+      "views": 45400,
+      "likes": 699,
+      "comments": 44,
+      "shares": null,
+      "saves": null
+    },
+    "creator_median_views": 8134,
+    "outlier_ratio": 5.581509712318662,
+    "engagement_rate": 0.016365638766519825,
+    "why": "Radial zoom blur, camcorder overlay, grainy tones, then plugin UI recording with title.",
+    "collected": "2026-12-29"
+  },
+  {
+    "id": "tiktok:7704289244079983905",
+    "platform": "tiktok",
+    "url": "https://www.tiktok.com/@aressae/video/7704289244079983905",
+    "creator": "aressae",
+    "niche": "creative",
+    "styles": [
+      "motion-shapes",
+      "kinetic-type",
+      "transitions"
+    ],
+    "effort": "heavy",
+    "language": null,
+    "posted": "2026-11-04",
+    "counts": {
+      "views": 37000,
+      "likes": 15,
+      "comments": 0,
+      "shares": 1,
+      "saves": 5
+    },
+    "creator_median_views": 6919,
+    "outlier_ratio": 5.347593582887701,
+    "engagement_rate": 0.0005675675675675675,
+    "why": "Showreel of 2D and 3D motion pieces: logo glitch, app cards, counters and animated charts.",
+    "collected": "2026-12-29"
+  },
+  {
+    "id": "instagram:Dbod1LYj7mf",
+    "platform": "instagram",
+    "url": "https://www.instagram.com/reel/Dbod1LYj7mf/",
+    "creator": "aescripts",
+    "niche": null,
+    "styles": [
+      "film-look",
+      "screen-ui",
+      "cards-callouts"
+    ],
+    "effort": "medium",
+    "language": "en",
+    "posted": "2026-08-04",
+    "counts": {
+      "views": 36600,
+      "likes": 990,
+      "comments": 180,
+      "shares": null,
+      "saves": null
+    },
+    "creator_median_views": 8134,
+    "outlier_ratio": 4.499631177772314,
+    "engagement_rate": 0.031967213114754096,
+    "why": "Moody grain and glass cards, tilted plugin screens, big red text, logo end card.",
+    "collected": "2026-12-29"
+  },
+  {
+    "id": "tiktok:7720972443401080071",
+    "platform": "tiktok",
+    "url": "https://www.tiktok.com/@duekneel/video/7720972443401080071",
+    "creator": "duekneel",
+    "niche": "ai-automation",
+    "styles": [
+      "cards-callouts",
+      "kinetic-type",
+      "screen-ui"
+    ],
+    "effort": "medium",
+    "language": "en",
+    "posted": "2026-12-19",
+    "counts": {
+      "views": 13900,
+      "likes": 41,
+      "comments": 3,
+      "shares": 7,
+      "saves": 25
+    },
+    "creator_median_views": 3209,
+    "outlier_ratio": 4.331567466500467,
+    "engagement_rate": 0.005467625899280576,
+    "why": "Facecam intro, then app screens and clean title cards with bold labels over AI clips.",
+    "collected": "2026-12-29"
+  },
+  {
+    "id": "tiktok:7719425789472558344",
+    "platform": "tiktok",
+    "url": "https://www.tiktok.com/@duekneel/video/7719425789472558344",
+    "creator": "duekneel",
+    "niche": null,
+    "styles": [
+      "screen-ui",
+      "kinetic-type",
+      "animated-captions"
+    ],
+    "effort": "medium",
+    "language": "en",
+    "posted": "2026-12-15",
+    "counts": {
+      "views": 13100,
+      "likes": 42,
+      "comments": 0,
+      "shares": 3,
+      "saves": 21
+    },
+    "creator_median_views": 3209,
+    "outlier_ratio": 4.0822686195076345,
+    "engagement_rate": 0.005038167938931298,
+    "why": "AI footage opens, then app screens with big stacked words dropping in one at a time.",
+    "collected": "2026-12-29"
+  },
+  {
+    "id": "tiktok:7491303195893976327",
+    "platform": "tiktok",
+    "url": "https://www.tiktok.com/@__diditee__/video/7491303195893976327",
+    "creator": "__diditee__",
+    "niche": null,
+    "styles": [
+      "screen-ui",
+      "kinetic-type",
+      "cards-callouts"
+    ],
+    "effort": "medium",
+    "language": "en",
+    "posted": "2025-04-09",
+    "counts": {
+      "views": 331000,
+      "likes": 18600,
+      "comments": 96,
+      "shares": 2141,
+      "saves": 16820
+    },
+    "creator_median_views": 84400,
+    "outlier_ratio": 3.9218009478672986,
+    "engagement_rate": 0.11376737160120846,
+    "why": "Presenter cuts to phone screens in cards with bold stacked title and word captions.",
+    "collected": "2026-12-29"
+  },
+  {
+    "id": "instagram:DDmXWhuJL9y",
+    "platform": "instagram",
+    "url": "https://www.instagram.com/reel/DDmXWhuJL9y/",
+    "creator": "mustiymk",
+    "niche": "creative",
+    "styles": [
+      "film-look",
+      "cutout-collage",
+      "kinetic-type",
+      "screen-ui"
+    ],
+    "effort": "medium",
+    "language": "en",
+    "posted": "2024-12-15",
+    "counts": {
+      "views": 193000,
+      "likes": 4437,
+      "comments": 760,
+      "shares": null,
+      "saves": null
+    },
+    "creator_median_views": 50900,
+    "outlier_ratio": 3.791748526522593,
+    "engagement_rate": 0.026927461139896372,
+    "why": "Black and white grainy panels with small typed text, screen clips and a silhouette cut-out.",
+    "collected": "2026-12-29"
+  },
+  {
+    "id": "instagram:DTPvX7jkdZ5",
+    "platform": "instagram",
+    "url": "https://www.instagram.com/reel/DTPvX7jkdZ5/",
+    "creator": "yuk.aji",
+    "niche": null,
+    "styles": [
+      "motion-shapes",
+      "screen-ui"
+    ],
+    "effort": "heavy",
+    "language": "en",
+    "posted": "2026-01-08",
+    "counts": {
+      "views": 62000,
+      "likes": 4922,
+      "comments": 63,
+      "shares": null,
+      "saves": null
+    },
+    "creator_median_views": 16500,
+    "outlier_ratio": 3.757575757575758,
+    "engagement_rate": 0.08040322580645161,
+    "why": "Soft gradient blobs and bars slide and morph with cursor and button UI, ending on a Work/Play title.",
+    "collected": "2026-12-29"
+  },
+  {
+    "id": "instagram:DRQCVPck31G",
+    "platform": "instagram",
+    "url": "https://www.instagram.com/reel/DRQCVPck31G/",
+    "creator": "motionbyakash",
+    "niche": "creative",
+    "styles": [
+      "3d-tracking",
+      "cards-callouts",
+      "screen-ui"
+    ],
+    "effort": "medium",
+    "language": "en",
+    "posted": "2025-11-19",
+    "counts": {
+      "views": 52100,
+      "likes": 2623,
+      "comments": 81,
+      "shares": null,
+      "saves": null
+    },
+    "creator_median_views": 15200,
+    "outlier_ratio": 3.4276315789473686,
+    "engagement_rate": 0.05190019193857966,
+    "why": "Talking head with plain captions cuts to cards of past intros and After Effects breakdowns, ending on a 3D logo reveal.",
+    "collected": "2026-12-29"
+  },
+  {
+    "id": "facebook:997353823409611",
+    "platform": "facebook",
+    "url": "https://www.facebook.com/reel/997353823409611",
+    "creator": "fluxcharts",
+    "niche": "finance-trading",
+    "styles": [
+      "kinetic-type",
+      "motion-shapes",
+      "screen-ui"
+    ],
+    "effort": "heavy",
+    "language": "en",
+    "posted": "2026-11-02",
+    "counts": {
+      "views": 25000,
+      "likes": 273,
+      "comments": 35,
+      "shares": 30,
+      "saves": null
+    },
+    "creator_median_views": 7800,
+    "outlier_ratio": 3.2051282051282053,
+    "engagement_rate": 0.01352,
+    "why": "Chart walkthrough with glowing words, animated candles, zone boxes and a closing call-to-action card.",
+    "collected": "2026-12-29"
+  },
+  {
+    "id": "tiktok:7717184745762819336",
+    "platform": "tiktok",
+    "url": "https://www.tiktok.com/@__diditee__/video/7717184745762819336",
+    "creator": "__diditee__",
+    "niche": null,
+    "styles": [
+      "animated-captions",
+      "split-screen",
+      "broll-cutaways"
+    ],
+    "effort": "medium",
+    "language": "en",
+    "posted": "2026-12-09",
+    "counts": {
+      "views": 112300,
+      "likes": 7090,
+      "comments": 50,
+      "shares": 635,
+      "saves": 573
+    },
+    "creator_median_views": 35100,
+    "outlier_ratio": 3.1994301994301995,
+    "engagement_rate": 0.07433659839715048,
+    "why": "Word captions over a hand-held demo, stacked above a cutaway clip of two men talking.",
+    "collected": "2026-12-29"
+  },
+  {
+    "id": "facebook:1123235187370998",
+    "platform": "facebook",
+    "url": "https://www.facebook.com/reel/1123235187370998",
+    "creator": "fluxcharts",
+    "niche": "finance-trading",
+    "styles": [
+      "kinetic-type",
+      "motion-shapes",
+      "animated-captions"
+    ],
+    "effort": "heavy",
+    "language": "en",
+    "posted": "2026-12-04",
+    "counts": {
+      "views": 23000,
+      "likes": 252,
+      "comments": 81,
+      "shares": 21,
+      "saves": null
+    },
+    "creator_median_views": 7800,
+    "outlier_ratio": 2.948717948717949,
+    "engagement_rate": 0.015391304347826087,
+    "why": "Glowing, glitchy and bold words slam onto animated charts with zone boxes and a closing card.",
+    "collected": "2026-12-29"
+  },
+  {
+    "id": "tiktok:7710654280788643104",
+    "platform": "tiktok",
+    "url": "https://www.tiktok.com/@enriquestory/video/7710654280788643104",
+    "creator": "enriquestory",
+    "niche": null,
+    "styles": [
+      "transitions",
+      "icons-draw-on",
+      "screen-ui",
+      "animated-captions"
+    ],
+    "effort": "medium",
+    "language": "en",
+    "posted": "2026-11-21",
+    "counts": {
+      "views": 189400,
+      "likes": 13700,
+      "comments": 124,
+      "shares": 1475,
+      "saves": 9933
+    },
+    "creator_median_views": 65300,
+    "outlier_ratio": 2.900459418070444,
+    "engagement_rate": 0.133220696937698,
+    "why": "Hand-drawn arrow title, match-cut outfit change, then phone editing steps with captions.",
+    "collected": "2026-12-29"
+  },
+  {
+    "id": "instagram:DSAug65gV91",
+    "platform": "instagram",
+    "url": "https://www.instagram.com/reel/DSAug65gV91/",
+    "creator": "yuk.aji",
+    "niche": "agency-web",
+    "styles": [
+      "motion-shapes",
+      "cards-callouts",
+      "kinetic-type"
+    ],
+    "effort": "heavy",
+    "language": "en",
+    "posted": "2025-12-08",
+    "counts": {
+      "views": 42500,
+      "likes": 2370,
+      "comments": 53,
+      "shares": null,
+      "saves": null
+    },
+    "creator_median_views": 16500,
+    "outlier_ratio": 2.5757575757575757,
+    "engagement_rate": 0.05701176470588235,
+    "why": "Dark green glow scenes with glass UI panels, a code window, glowing orbs and short title text, then a call button.",
+    "collected": "2026-12-29"
+  },
+  {
+    "id": "instagram:DgSF4MvxUDf",
+    "platform": "instagram",
+    "url": "https://www.instagram.com/reel/DgSF4MvxUDf/",
+    "creator": "yuk.aji",
+    "niche": "creative",
+    "styles": [
+      "motion-shapes",
+      "3d-tracking",
+      "kinetic-type"
+    ],
+    "effort": "heavy",
+    "language": "en",
+    "posted": "2026-11-28",
+    "counts": {
+      "views": 39000,
+      "likes": 2520,
+      "comments": 29,
+      "shares": null,
+      "saves": null
+    },
+    "creator_median_views": 16500,
+    "outlier_ratio": 2.3636363636363638,
+    "engagement_rate": 0.06535897435897436,
+    "why": "Showreel of many designed scenes: 3D shapes, glass cards, UI mockups, pixel-portrait, and type placed over footage.",
+    "collected": "2026-12-29"
+  },
+  {
+    "id": "instagram:DUqe5r5Ds5o",
+    "platform": "instagram",
+    "url": "https://www.instagram.com/reel/DUqe5r5Ds5o/",
+    "creator": "holke79",
+    "niche": "creative",
+    "styles": [
+      "kinetic-type"
+    ],
+    "effort": "medium",
+    "language": "en",
+    "posted": "2026-02-12",
+    "counts": {
+      "views": 15100,
+      "likes": 325,
+      "comments": 9,
+      "shares": null,
+      "saves": null
+    },
+    "creator_median_views": 6535,
+    "outlier_ratio": 2.3106350420811017,
+    "engagement_rate": 0.022119205298013245,
+    "why": "A pixelated face sharpens as one word builds letter by letter over it, plain white text.",
+    "collected": "2026-12-29"
+  },
+  {
+    "id": "tiktok:7711810815497653543",
+    "platform": "tiktok",
+    "url": "https://www.tiktok.com/@enriquestory/video/7711810815497653543",
+    "creator": "enriquestory",
+    "niche": null,
+    "styles": [
+      "transitions",
+      "icons-draw-on",
+      "screen-ui",
+      "animated-captions"
+    ],
+    "effort": "medium",
+    "language": "en",
+    "posted": "2026-11-24",
+    "counts": {
+      "views": 149400,
+      "likes": 5911,
+      "comments": 24,
+      "shares": 661,
+      "saves": 3852
+    },
+    "creator_median_views": 65300,
+    "outlier_ratio": 2.2879019908116387,
+    "engagement_rate": 0.0699330655957162,
+    "why": "Hand-written title and arrow, fist match-cut transition, phone editor steps, word captions.",
+    "collected": "2026-12-29"
+  },
+  {
+    "id": "tiktok:7520185030455397639",
+    "platform": "tiktok",
+    "url": "https://www.tiktok.com/@__diditee__/video/7520185030455397639",
+    "creator": "__diditee__",
+    "niche": "creative",
+    "styles": [
+      "cards-callouts",
+      "screen-ui",
+      "cutout-collage",
+      "animated-captions"
+    ],
+    "effort": "medium",
+    "language": "en",
+    "posted": "2025-06-26",
+    "counts": {
+      "views": 191300,
+      "likes": 7401,
+      "comments": 62,
+      "shares": 1423,
+      "saves": 6907
+    },
+    "creator_median_views": 84400,
+    "outlier_ratio": 2.2665876777251186,
+    "engagement_rate": 0.08255619445896498,
+    "why": "Bold title, app screen cards, then circle-portrait and generated-video cards on a paper background.",
+    "collected": "2026-12-29"
+  },
+  {
+    "id": "instagram:CuUv8EgMuRI",
+    "platform": "instagram",
+    "url": "https://www.instagram.com/reel/CuUv8EgMuRI/",
+    "creator": "holke79",
+    "niche": "creative",
+    "styles": [
+      "kinetic-type",
+      "motion-shapes"
+    ],
+    "effort": "medium",
+    "language": "en",
+    "posted": "2023-07-05",
+    "counts": {
+      "views": 14700,
+      "likes": 646,
+      "comments": 11,
+      "shares": null,
+      "saves": null
+    },
+    "creator_median_views": 7192,
+    "outlier_ratio": 2.0439377085650725,
+    "engagement_rate": 0.04469387755102041,
+    "why": "Huge blue condensed type builds on pink, then a duotone photo flash, a logo and a colour-flashing link list.",
+    "collected": "2026-12-29"
+  }
+]
